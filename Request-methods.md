@@ -41,9 +41,23 @@ Get a movie list.
 
 `AlloHelper::showtimesByZip( int|string $zip [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]] )`
 ----------------------------------------------------------------------------------------------------------------
-Get a list of cinemas by zip and the list of movies that are currently.
+Get with zip code a list of cinemas and the list of movies that are currently.
 
 + `int|string $zip` : the cinema's zip code ;
++ `string $date = null` : get list of show times for one date only ;
++ `int $movieCode = null` : get list of show times for one movie only ;
++ `int $count = 10` : maximum number of results per page ;
++ `int $page = 1` : result page ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::showtimesByPosition( float $lat, float $long [, int $radius [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]]] )`
+----------------------------------------------------------------------------------------------------------------
+Get with latitude and longitude a list of cinemas and the list of movies that are currently.
+
++ `float $lat` : a latitude ;
++ `float $long` : a longitude ;
++ `int $radius = 10` : the radius around the position ;
 + `string $date = null` : get list of show times for one date only ;
 + `int $movieCode = null` : get list of show times for one movie only ;
 + `int $count = 10` : maximum number of results per page ;
