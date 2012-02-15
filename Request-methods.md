@@ -64,3 +64,16 @@ Get with latitude and longitude a list of cinemas and the list of movies that ar
 + `int $page = 1` : result page ;
 + `&$url = null` : a reference to the URL used.
 
+
+`AlloHelper::showtimesByTheaters( array|string $theaters [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]] )`
+----------------------------------------------------------------------------------------------------------------
+Get a list of cinemas with there code and the list of movies that are currently.
+
++ `array|string $theaters` : the cinema code or an array of cinemas code ;
++ `string $date = null` : get list of show times for one date only ;
++ `int $movieCode = null` : get list of show times for one movie only ;
++ `int $count = 10` : maximum number of results per page ;
++ `int $page = 1` : result page ;
++ `&$url = null` : a reference to the URL used.
+
+
