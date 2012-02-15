@@ -77,3 +77,74 @@ Get a list of cinemas with there code and the list of movies that are currently.
 + `&$url = null` : a reference to the URL used.
 
 
+`AlloHelper::movie( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about a movie.
+
++ `int $code` : the movie code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::news( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about a news (article from Allociné).
+
++ `int $code` : the news code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::person( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about a person (actor, director, etc).
+
++ `int $code` : the person code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::media( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about a media (video / picture).
+
++ `int $code` : the media code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::filmography( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get the filmography o a person.
+
++ `int $code` : the person code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::tvserie( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about a TV serie.
+
++ `int $code` : the TV serie code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::season( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about a season of a TV serie.
+
++ `int $code` : the season code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
+
+`AlloHelper::episode( int $code [, string $profile [, &$url ]] )`
+----------------------------------------------------------------------------------------------------------------
+Get information about an episode of a season of a TV serie.
+
++ `int $code` : the episode code ;
++ `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
++ `&$url = null` : a reference to the URL used.
+
