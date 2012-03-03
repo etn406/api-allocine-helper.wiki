@@ -5,7 +5,7 @@ Methods:
 ========
 
 `AlloHelper::search( string $q [, int $page [, int $count [, bool $sortMovies [, array $filter [, &$url ]]]]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Search some data on Allociné with keywords.
 
 + `string $q` : keywords (need more than one character) ;
@@ -17,7 +17,7 @@ Search some data on Allociné with keywords.
 
 
 `AlloHelper::reviewlist( int $code [, string $filter [, string $type [, int $count [, int $page [, &$url ]]]]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get the reviews of spectators or of press about a movie or a TV series.
 
 + `int $code` : Code of the movie or the TV serie ;
@@ -29,7 +29,7 @@ Get the reviews of spectators or of press about a movie or a TV series.
 
 
 `AlloHelper::movielist( [ string $filter [, string $order [, int $count [, int $page [, &$url ]]]]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get a movie list.
 
 + `string $filter = 'nowshowing'` : the movie type to get: "nowshowing" or "comingsoon" ;
@@ -40,7 +40,7 @@ Get a movie list.
 
 
 `AlloHelper::showtimesByZip( int|string $zip [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get with zip code a list of cinemas and the list of movies that are currently.
 
 + `int|string $zip` : the cinema's zip code ;
@@ -52,7 +52,7 @@ Get with zip code a list of cinemas and the list of movies that are currently.
 
 
 `AlloHelper::showtimesByPosition( float $lat, float $long [, int $radius [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get with latitude and longitude a list of cinemas and the list of movies that are currently.
 
 + `float $lat` : a latitude ;
@@ -66,7 +66,7 @@ Get with latitude and longitude a list of cinemas and the list of movies that ar
 
 
 `AlloHelper::showtimesByTheaters( array|string $theaters [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get a list of cinemas with there code and the list of movies that are currently.
 
 + `array|string $theaters` : the cinema code or an array of cinemas code ;
@@ -78,7 +78,7 @@ Get a list of cinemas with there code and the list of movies that are currently.
 
 
 `AlloHelper::movie( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about a movie.
 
 + `int $code` : the movie code ;
@@ -87,7 +87,7 @@ Get information about a movie.
 
 
 `AlloHelper::news( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about a news (article from Allociné).
 
 + `int $code` : the news code ;
@@ -105,7 +105,7 @@ Get information about a person (actor, director, etc).
 
 
 `AlloHelper::media( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about a media (video / picture).
 
 + `int $code` : the media code ;
@@ -114,7 +114,7 @@ Get information about a media (video / picture).
 
 
 `AlloHelper::filmography( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get the filmography o a person.
 
 + `int $code` : the person code ;
@@ -123,7 +123,7 @@ Get the filmography o a person.
 
 
 `AlloHelper::tvserie( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about a TV serie.
 
 + `int $code` : the TV serie code ;
@@ -132,7 +132,7 @@ Get information about a TV serie.
 
 
 `AlloHelper::season( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about a season of a TV serie.
 
 + `int $code` : the season code ;
@@ -141,7 +141,7 @@ Get information about a season of a TV serie.
 
 
 `AlloHelper::episode( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about an episode of a season of a TV serie.
 
 + `int $code` : the episode code ;
