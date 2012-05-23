@@ -16,6 +16,7 @@ Search some data on Allociné with keywords.
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::reviewlist( int $code [, string $filter [, string $type [, int $count [, int $page [, &$url ]]]]] )`
 
 Get the reviews of spectators or of press about a movie or a TV series.
@@ -26,6 +27,7 @@ Get the reviews of spectators or of press about a movie or a TV series.
 + `int $count = 10` : maximum number of results per page ;
 + `int $page = 1` : result page ;
 + `&$url = null` : a reference to the URL used.
+
 
 
 `AlloHelper::movielist( [ string $filter [, string $order [, int $count [, int $page [, &$url ]]]]] )`
@@ -39,6 +41,7 @@ Get a movie list.
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::showtimesByZip( int|string $zip [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]] )`
 
 Get with zip code a list of cinemas and the list of movies that are currently.
@@ -49,6 +52,7 @@ Get with zip code a list of cinemas and the list of movies that are currently.
 + `int $count = 10` : maximum number of results per page ;
 + `int $page = 1` : result page ;
 + `&$url = null` : a reference to the URL used.
+
 
 
 `AlloHelper::showtimesByPosition( float $lat, float $long [, int $radius [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]]] )`
@@ -65,6 +69,7 @@ Get with latitude and longitude a list of cinemas and the list of movies that ar
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::showtimesByTheaters( array|string $theaters [, string $date [, int $movieCode [, int $count [, int $page [, &$url ]]]]] )`
 
 Get a list of cinemas with there code and the list of movies that are currently.
@@ -77,6 +82,7 @@ Get a list of cinemas with there code and the list of movies that are currently.
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::movie( int $code [, string $profile [, &$url ]] )`
 
 Get information about a movie.
@@ -84,6 +90,7 @@ Get information about a movie.
 + `int $code` : the movie code ;
 + `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
 + `&$url = null` : a reference to the URL used.
+
 
 
 `AlloHelper::news( int $code [, string $profile [, &$url ]] )`
@@ -95,13 +102,15 @@ Get information about a news (article from Allociné).
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::person( int $code [, string $profile [, &$url ]] )`
-----------------------------------------------------------------------------------------------------------------
+
 Get information about a person (actor, director, etc).
 
 + `int $code` : the person code ;
 + `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
 + `&$url = null` : a reference to the URL used.
+
 
 
 `AlloHelper::media( int $code [, string $profile [, &$url ]] )`
@@ -113,6 +122,7 @@ Get information about a media (video / picture).
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::filmography( int $code [, string $profile [, &$url ]] )`
 
 Get the filmography o a person.
@@ -120,6 +130,7 @@ Get the filmography o a person.
 + `int $code` : the person code ;
 + `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
 + `&$url = null` : a reference to the URL used.
+
 
 
 `AlloHelper::tvserie( int $code [, string $profile [, &$url ]] )`
@@ -131,6 +142,7 @@ Get information about a TV serie.
 + `&$url = null` : a reference to the URL used.
 
 
+
 `AlloHelper::season( int $code [, string $profile [, &$url ]] )`
 
 Get information about a season of a TV serie.
@@ -138,6 +150,7 @@ Get information about a season of a TV serie.
 + `int $code` : the season code ;
 + `int $profile = 'medium'` : quantity of information to return: "small", "medium" or "large" ;
 + `&$url = null` : a reference to the URL used.
+
 
 
 `AlloHelper::episode( int $code [, string $profile [, &$url ]] )`
